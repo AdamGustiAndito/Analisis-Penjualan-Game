@@ -1,4 +1,4 @@
-# 🎮 Prediksi Potensi Sukses Video Game
+# 🎮 Analisis Penjualan Video Game
 **Proyek Terintegrasi Data Analyst TripleTen**
 
 ## 📌 Deskripsi
@@ -22,7 +22,7 @@ Proyek ini bertujuan untuk mengidentifikasi pola-pola yang menentukan keberhasil
 
 ## 📂 File Repository
 📁 [Dataset](https://github.com/AdamGustiAndito/Analisis-Penjualan-Game/blob/main/games.csv) → Dataset yang digunakan (`games.csv`)  
-📁 [Notebook](https://github.com/AdamGustiAndito/Analisis-Penjualan-Game/blob/main/Game-Sales-Analysis.ipynb) → Jupyter Notebook untuk analisis lengkap  
+📁 [Notebook]([https://github.com/AdamGustiAndito/Analisis-Penjualan-Game/blob/main/Game-Sales-Analysis.ipynb](https://github.com/AdamGustiAndito/Analisis-Penjualan-Game/blob/main/Game%20Sales%20Analysis.ipynb)) → Jupyter Notebook untuk analisis lengkap  
 
 
 ## 📌 Teknologi yang Digunakan
